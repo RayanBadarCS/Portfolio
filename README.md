@@ -74,10 +74,10 @@ Welcome to my **personal portfolio website** — a sleek, responsive, and modern
 
 ```bash
 # Clone the repo
-git clone https://github.com/your-username/your-repo-name.git
+git clone https://github.com/RayanBadarCS/Portfolio.git
 
 # Navigate to the folder
-cd your-repo-name
+cd Portfolio
 
 # Open index.html in your browser
 ````
@@ -91,7 +91,7 @@ cd your-repo-name
 Feel free to reach out via email or LinkedIn for collaborations or freelance opportunities:
 
 * [rayanbadar900@gmail.com](mailto:rayanbadar900@gmail.com)
-* [LinkedIn Profile](https://www.linkedin.com/in/rayan-badar-141ab835a/)
+* [LinkedIn Profile](https://www.linkedin.com/in/rayan-badar-b64542367/)
 
 ---
 
